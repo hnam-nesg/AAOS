@@ -1,0 +1,2 @@
+/home/nesg/aaos-apps/mediaplayer/mediaplayer_standalone_autogen/include/../UVLADIE3JM/moc_mediabackend.cpp.json
+/home/nesg/aaos-apps/mediaplayer/mediaplayer_standalone_autogen/include/../UVLADIE3JM/moc_mediaqmlbackend.cpp.json

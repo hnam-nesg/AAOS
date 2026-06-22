@@ -1,0 +1,52 @@
+{
+    "classes": [
+        {
+            "className": "MediaQmlBackend",
+            "lineNumber": 8,
+            "object": true,
+            "properties": [
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 11,
+                    "name": "player",
+                    "override": false,
+                    "read": "player",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "MediaBackend*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 12,
+                    "name": "audio",
+                    "override": false,
+                    "read": "audio",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "AudioBackend*",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "MediaQmlBackend",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "mediaqmlbackend.h",
+    "outputRevision": 69
+}

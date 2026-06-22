@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.nesg.aaos.mirror"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.INTERNAL_SYSTEM_WINDOW" />
+
+    <!-- Bắt buộc cho TYPE_APPLICATION_OVERLAY -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:smallScreens="true" />
+
+    <application
+        android:name="org.qtproject.qt.android.bindings.QtApplication"
+        android:hardwareAccelerated="true"
+        android:label="NESG Mirror"
+        android:enableOnBackInvokedCallback="false"
+        android:allowBackup="false"
+        android:fullBackupOnly="false"
+        android:usesCleartextTraffic="true">
+
+        <!-- Activity này chỉ để bấm icon hoặc am start rồi bật Service.
+             Không hiển thị UI Qt, không chiếm touch fullscreen. -->
+        <activity
+            android:name="com.nesg.aaos.mirror.MirrorOverlayLauncherActivity"
+            android:label="NESG Mirror"
+            android:launchMode="singleTask"
+            android:excludeFromRecents="true"
+            android:screenOrientation="landscape"
+            android:theme="@style/NesgMirrorLauncherTheme"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Overlay thật nằm ở đây -->
+        <service
+            android:name="com.nesg.aaos.mirror.MirrorOverlayService"
+            android:enabled="true"
+            android:exported="false"
+            android:stopWithTask="false">
+            <meta-data
+                android:name="android.app.background_running"
+                android:value="true" />
+        </service>
+
+        <receiver
+            android:name=".OverlayActivationReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.nesg.aaos.overlay.action.ACTIVATE" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.qtprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/qtprovider_paths" />
+        </provider>
+
+    </application>
+</manifest>

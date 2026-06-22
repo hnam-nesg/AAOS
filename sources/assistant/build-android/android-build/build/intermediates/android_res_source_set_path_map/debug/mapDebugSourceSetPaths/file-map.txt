@@ -1,0 +1,16 @@
+com.nesg.aaos.assistant-annotation-experimental-1.4.1-0 /home/nesg/.gradle/caches/9.3.1/transforms/54d527d3261a86b478da778dc90e8895/transformed/annotation-experimental-1.4.1/res
+com.nesg.aaos.assistant-profileinstaller-1.3.0-1 /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/res
+com.nesg.aaos.assistant-startup-runtime-1.1.1-2 /home/nesg/.gradle/caches/9.3.1/transforms/ae5a462dda10bb9dd0b61ae9839dc4ea/transformed/startup-runtime-1.1.1/res
+com.nesg.aaos.assistant-core-1.17.0-3 /home/nesg/.gradle/caches/9.3.1/transforms/b51518a94f09ee8117d69f5260ad0efa/transformed/core-1.17.0/res
+com.nesg.aaos.assistant-lifecycle-runtime-2.6.2-4 /home/nesg/.gradle/caches/9.3.1/transforms/c427603ff396130b95526f49faee7f43/transformed/lifecycle-runtime-2.6.2/res
+com.nesg.aaos.assistant-core-viewtree-1.0.0-5 /home/nesg/.gradle/caches/9.3.1/transforms/c6863405f41ad0b8d48bbc983153ec48/transformed/core-viewtree-1.0.0/res
+com.nesg.aaos.assistant-core-runtime-2.2.0-6 /home/nesg/.gradle/caches/9.3.1/transforms/cfa39b2b8b31a9533cc2108ebd977527/transformed/core-runtime-2.2.0/res
+com.nesg.aaos.assistant-tracing-1.2.0-7 /home/nesg/.gradle/caches/9.3.1/transforms/d195f88f2d1fb7d73c53d79477f10a04/transformed/tracing-1.2.0/res
+com.nesg.aaos.assistant-java-8 /home/nesg/Qt/6.11.1/android_arm64_v8a/src/android/java/res
+com.nesg.aaos.assistant-pngs-9 /home/nesg/aaos-apps/assistant/build-android/android-build/build/generated/res/pngs/debug
+com.nesg.aaos.assistant-updated_navigation_xml-10 /home/nesg/aaos-apps/assistant/build-android/android-build/build/generated/updated_navigation_xml/debug
+com.nesg.aaos.assistant-packageDebugResources-11 /home/nesg/aaos-apps/assistant/build-android/android-build/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.nesg.aaos.assistant-packageDebugResources-12 /home/nesg/aaos-apps/assistant/build-android/android-build/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.nesg.aaos.assistant-debug-13 /home/nesg/aaos-apps/assistant/build-android/android-build/build/intermediates/merged_res/debug/mergeDebugResources
+com.nesg.aaos.assistant-android-build-14 /home/nesg/aaos-apps/assistant/build-android/android-build/res
+com.nesg.aaos.assistant-debug-15 /home/nesg/aaos-apps/assistant/build-android/android-build/src/debug/res

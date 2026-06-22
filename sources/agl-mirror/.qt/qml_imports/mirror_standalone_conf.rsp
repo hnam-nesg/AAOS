@@ -1,0 +1,9 @@
+-rootPath
+/home/nesg/aaos-apps/agl-mirror
+-cmake-output
+-output-file
+/home/nesg/aaos-apps/agl-mirror/.qt/qml_imports/mirror_standalone_conf.cmake
+-importPath
+/home/nesg/aaos-apps/agl-mirror
+-importPath
+/home/nesg/Qt/6.11.1/android_arm64_v8a/qml

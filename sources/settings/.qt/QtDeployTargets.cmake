@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_settings_standalone_FILE /home/nesg/aaos-apps/settings/libsettings_standalone_arm64-v8a.so)
+set(__QT_DEPLOY_TARGET_settings_standalone_TYPE MODULE_LIBRARY)

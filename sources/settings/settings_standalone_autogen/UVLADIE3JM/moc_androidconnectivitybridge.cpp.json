@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "AndroidConnectivityBridge",
+            "lineNumber": 10,
+            "object": true,
+            "qualifiedClassName": "AndroidConnectivityBridge",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "androidconnectivitybridge.h",
+    "outputRevision": 69
+}

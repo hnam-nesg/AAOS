@@ -1,0 +1,5 @@
+/home/nesg/aaos-apps/settings/settings_standalone_autogen/include/../UVLADIE3JM/moc_androidconnectivitybridge.cpp.json
+/home/nesg/aaos-apps/settings/settings_standalone_autogen/include/../UVLADIE3JM/moc_assistantsettingsmanager.cpp.json
+/home/nesg/aaos-apps/settings/settings_standalone_autogen/include/../UVLADIE3JM/moc_bluetoothbackend.cpp.json
+/home/nesg/aaos-apps/settings/settings_standalone_autogen/include/../UVLADIE3JM/moc_settingsqmlbackend.cpp.json
+/home/nesg/aaos-apps/settings/settings_standalone_autogen/include/../UVLADIE3JM/moc_wifibackend.cpp.json

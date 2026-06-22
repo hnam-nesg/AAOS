@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/nesg/aaos-apps/assistant/build-android/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

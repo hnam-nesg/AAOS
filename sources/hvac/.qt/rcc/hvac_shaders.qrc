@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="windflow.frag.qsb">/home/nesg/aaos-apps/hvac/.qsb/windflow.frag.qsb</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,29 @@
+{
+	"BUILD_DIR" : "/home/nesg/aaos-apps/agl-mirror/mirror_standalone_autogen",
+	"CMAKE_BINARY_DIR" : "/home/nesg/aaos-apps/agl-mirror",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/nesg/aaos-apps/agl-mirror",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/nesg/aaos-apps/agl-mirror",
+	"CMAKE_SOURCE_DIR" : "/home/nesg/aaos-apps/agl-mirror",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/nesg/aaos-apps/agl-mirror/mirror_standalone_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/nesg/aaos-apps/agl-mirror/qml/images/background.png",
+		"/home/nesg/aaos-apps/agl-mirror/qml/images/mirror-left.png",
+		"/home/nesg/aaos-apps/agl-mirror/qml/images/Roboto-BoldCondensed.ttf",
+		"/home/nesg/aaos-apps/agl-mirror/qml/images/mirror-right.png",
+		"/home/nesg/aaos-apps/agl-mirror/qml/images/line_devider.png"
+	],
+	"LOCK_FILE" : "/home/nesg/aaos-apps/agl-mirror/CMakeFiles/mirror_standalone_autogen.dir/AutoRcc_images_24Z3FMKP54_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "images" ],
+	"OUTPUT_CHECKSUM" : "24Z3FMKP54",
+	"OUTPUT_NAME" : "qrc_images.cpp",
+	"RCC_EXECUTABLE" : "/home/nesg/Qt/6.11.1/gcc_64/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/nesg/aaos-apps/agl-mirror/CMakeFiles/mirror_standalone_autogen.dir/AutoRcc_images_24Z3FMKP54_Used.txt",
+	"SOURCE" : "/home/nesg/aaos-apps/agl-mirror/qml/images/images.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

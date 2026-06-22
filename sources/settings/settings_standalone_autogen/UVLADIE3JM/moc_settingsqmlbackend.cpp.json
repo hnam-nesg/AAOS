@@ -1,0 +1,116 @@
+{
+    "classes": [
+        {
+            "className": "SettingsQmlBackend",
+            "lineNumber": 10,
+            "object": true,
+            "properties": [
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 13,
+                    "name": "bluetooth",
+                    "override": false,
+                    "read": "bluetooth",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "BluetoothBackend*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 14,
+                    "name": "pairedModel",
+                    "override": false,
+                    "read": "pairedModel",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "BluetoothDeviceModel*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 15,
+                    "name": "discoveryModel",
+                    "override": false,
+                    "read": "discoveryModel",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "BluetoothDeviceModel*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 16,
+                    "name": "wifi",
+                    "override": false,
+                    "read": "wifi",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "WifiBackend*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "lineNumber": 17,
+                    "name": "wifiNetworkModel",
+                    "override": false,
+                    "read": "wifiNetworkModel",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "WifiNetworkModel*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "lineNumber": 18,
+                    "name": "assistantSettings",
+                    "override": false,
+                    "read": "assistantSettings",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "AssistantSettingsManager*",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "SettingsQmlBackend",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "settingsqmlbackend.h",
+    "outputRevision": 69
+}

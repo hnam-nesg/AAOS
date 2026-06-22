@@ -1,0 +1,33 @@
+{
+	"BUILD_DIR" : "/home/nesg/aaos-apps/hvac/hvac_standalone_autogen",
+	"CMAKE_BINARY_DIR" : "/home/nesg/aaos-apps/hvac",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/nesg/aaos-apps/hvac",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/nesg/aaos-apps/hvac",
+	"CMAKE_SOURCE_DIR" : "/home/nesg/aaos-apps/hvac",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/nesg/aaos-apps/hvac/hvac_standalone_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/nesg/aaos-apps/hvac/SlideBar.qml",
+		"/home/nesg/aaos-apps/hvac/WindSlideBar.qml",
+		"/home/nesg/aaos-apps/hvac/HL_Button.qml",
+		"/home/nesg/aaos-apps/hvac/BluePanel.qml",
+		"/home/nesg/aaos-apps/hvac/HVAC.qml",
+		"/home/nesg/aaos-apps/hvac/ButtonControl.qml",
+		"/home/nesg/aaos-apps/hvac/BorderColor.qml",
+		"/home/nesg/aaos-apps/hvac/WindFlowShader.qml",
+		"/home/nesg/aaos-apps/hvac/Background.qml"
+	],
+	"LOCK_FILE" : "/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_autogen.dir/AutoRcc_hvac_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "hvac" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_hvac.cpp",
+	"RCC_EXECUTABLE" : "/home/nesg/Qt/6.11.1/gcc_64/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_autogen.dir/AutoRcc_hvac_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/nesg/aaos-apps/hvac/hvac.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

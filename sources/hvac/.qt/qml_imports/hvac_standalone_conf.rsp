@@ -1,0 +1,11 @@
+-rootPath
+/home/nesg/aaos-apps/hvac
+-cmake-output
+-output-file
+/home/nesg/aaos-apps/hvac/.qt/qml_imports/hvac_standalone_conf.cmake
+-importPath
+/home/nesg/aaos-apps/hvac
+-importPath
+/home/nesg/Qt/6.11.1/android_arm64_v8a/qml
+-qrcFiles
+/home/nesg/aaos-apps/hvac/.qt/rcc/hvac_shaders.qrc

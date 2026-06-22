@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_light_standalone_FILE /home/nesg/aaos-apps/light/liblight_standalone_arm64-v8a.so)
+set(__QT_DEPLOY_TARGET_light_standalone_TYPE MODULE_LIBRARY)

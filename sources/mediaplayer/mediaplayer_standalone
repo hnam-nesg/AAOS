@@ -1,0 +1,8 @@
+#!/bin/sh
+
+/home/nesg/Qt/6.11.1/gcc_64/libexec/qt-android-runner.py \
+    --adb "/home/nesg/Android/Sdk/platform-tools/adb" \
+    --build-path "/home/nesg/aaos-apps/mediaplayer/android-build" \
+    --apk "/home/nesg/aaos-apps/mediaplayer/android-build/mediaplayer_standalone.apk" \
+    $@
+

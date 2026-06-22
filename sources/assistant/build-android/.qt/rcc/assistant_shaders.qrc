@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="assistant.frag.qsb">/home/nesg/aaos-apps/assistant/build-android/.qsb/assistant.frag.qsb</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_mediaplayer_standalone_FILE /home/nesg/aaos-apps/mediaplayer/libmediaplayer_standalone_arm64-v8a.so)
+set(__QT_DEPLOY_TARGET_mediaplayer_standalone_TYPE MODULE_LIBRARY)

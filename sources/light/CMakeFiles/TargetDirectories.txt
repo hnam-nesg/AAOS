@@ -1,0 +1,17 @@
+/home/nesg/aaos-apps/light/CMakeFiles/apk.dir
+/home/nesg/aaos-apps/light/CMakeFiles/aab.dir
+/home/nesg/aaos-apps/light/CMakeFiles/aar.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_other_files.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_copy_apk_dependencies.dir
+/home/nesg/aaos-apps/light/CMakeFiles/_qt_internal_apk_dependencies.dir
+/home/nesg/aaos-apps/light/CMakeFiles/qt_internal_plugins.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_prepare_apk_dir.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_make_apk.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_make_aar.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_make_aab.dir
+/home/nesg/aaos-apps/light/CMakeFiles/apk_all.dir
+/home/nesg/aaos-apps/light/CMakeFiles/edit_cache.dir
+/home/nesg/aaos-apps/light/CMakeFiles/rebuild_cache.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_autogen_timestamp_deps.dir
+/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_autogen.dir

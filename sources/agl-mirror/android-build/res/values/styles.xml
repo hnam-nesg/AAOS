@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Activity launcher chỉ dùng để start service rồi finish.
+         Không phải UI chính, không phải overlay panel. -->
+    <style name="NesgMirrorLauncherTheme" parent="@android:style/Theme.NoDisplay" />
+
+</resources>

@@ -1,0 +1,17 @@
+/home/nesg/aaos-apps/steering/CMakeFiles/apk.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/aab.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/aar.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_other_files.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_copy_apk_dependencies.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/_qt_internal_apk_dependencies.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/qt_internal_plugins.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_prepare_apk_dir.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_make_apk.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_make_aar.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_make_aab.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/apk_all.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/edit_cache.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/rebuild_cache.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_autogen_timestamp_deps.dir
+/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_autogen.dir

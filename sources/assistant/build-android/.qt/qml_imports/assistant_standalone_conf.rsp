@@ -1,0 +1,11 @@
+-rootPath
+/home/nesg/aaos-apps/assistant
+-cmake-output
+-output-file
+/home/nesg/aaos-apps/assistant/build-android/.qt/qml_imports/assistant_standalone_conf.cmake
+-importPath
+/home/nesg/aaos-apps/assistant/build-android
+-importPath
+/home/nesg/Qt/6.11.1/android_arm64_v8a/qml
+-qrcFiles
+/home/nesg/aaos-apps/assistant/build-android/.qt/rcc/assistant_shaders.qrc

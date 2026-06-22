@@ -1,0 +1,33 @@
+{
+	"BUILD_DIR" : "/home/nesg/aaos-apps/light/light_standalone_autogen",
+	"CMAKE_BINARY_DIR" : "/home/nesg/aaos-apps/light",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/nesg/aaos-apps/light",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/nesg/aaos-apps/light",
+	"CMAKE_SOURCE_DIR" : "/home/nesg/aaos-apps/light",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/nesg/aaos-apps/light/light_standalone_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/nesg/aaos-apps/light/qml/images/taillight.png",
+		"/home/nesg/aaos-apps/light/qml/images/fog_light_l.png",
+		"/home/nesg/aaos-apps/light/qml/images/fog_light_r.png",
+		"/home/nesg/aaos-apps/light/qml/images/settings.png",
+		"/home/nesg/aaos-apps/light/qml/images/mercedes_light.png",
+		"/home/nesg/aaos-apps/light/qml/images/headlight.png",
+		"/home/nesg/aaos-apps/light/qml/images/Roboto-BoldCondensed.ttf",
+		"/home/nesg/aaos-apps/light/qml/images/light_off.png",
+		"/home/nesg/aaos-apps/light/qml/images/light_auto.png"
+	],
+	"LOCK_FILE" : "/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_autogen.dir/AutoRcc_images_24Z3FMKP54_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "images" ],
+	"OUTPUT_CHECKSUM" : "24Z3FMKP54",
+	"OUTPUT_NAME" : "qrc_images.cpp",
+	"RCC_EXECUTABLE" : "/home/nesg/Qt/6.11.1/gcc_64/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/nesg/aaos-apps/light/CMakeFiles/light_standalone_autogen.dir/AutoRcc_images_24Z3FMKP54_Used.txt",
+	"SOURCE" : "/home/nesg/aaos-apps/light/qml/images/images.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

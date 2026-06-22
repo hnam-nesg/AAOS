@@ -1,0 +1,9 @@
+-rootPath
+/home/nesg/aaos-apps/drivemode
+-cmake-output
+-output-file
+/home/nesg/aaos-apps/drivemode/.qt/qml_imports/drivemode_standalone_conf.cmake
+-importPath
+/home/nesg/aaos-apps/drivemode
+-importPath
+/home/nesg/Qt/6.11.1/android_arm64_v8a/qml

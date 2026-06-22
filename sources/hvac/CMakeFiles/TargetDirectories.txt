@@ -1,0 +1,17 @@
+/home/nesg/aaos-apps/hvac/CMakeFiles/apk.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/aab.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/aar.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_other_files.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_copy_apk_dependencies.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/_qt_internal_apk_dependencies.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/qt_internal_plugins.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_prepare_apk_dir.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_make_apk.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_make_aar.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_make_aab.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/apk_all.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/edit_cache.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/rebuild_cache.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_autogen_timestamp_deps.dir
+/home/nesg/aaos-apps/hvac/CMakeFiles/hvac_standalone_autogen.dir

@@ -1,0 +1,9 @@
+-rootPath
+/home/nesg/aaos-apps/mediaplayer
+-cmake-output
+-output-file
+/home/nesg/aaos-apps/mediaplayer/.qt/qml_imports/mediaplayer_standalone_conf.cmake
+-importPath
+/home/nesg/aaos-apps/mediaplayer
+-importPath
+/home/nesg/Qt/6.11.1/android_arm64_v8a/qml

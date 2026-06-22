@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_assistant_standalone_FILE /home/nesg/aaos-apps/assistant/build-android/libassistant_standalone_arm64-v8a.so)
+set(__QT_DEPLOY_TARGET_assistant_standalone_TYPE MODULE_LIBRARY)

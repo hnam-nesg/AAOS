@@ -1,0 +1,18 @@
+AOSP=~/aaos-rpi5-android16
+APK_IN=/home/nesg/aaos-apps/launcher/android-build/launcher_standalone.apk
+APK_ALIGNED=/tmp/launcher-aligned.apk
+APK_SIGNED=/tmp/launcher-platform.apk
+
+rm -f $APK_ALIGNED $APK_SIGNED
+
+/home/nesg/Android/Sdk/build-tools/36.0.0/zipalign -f 4 \
+  $APK_IN \
+  $APK_ALIGNED
+
+/home/nesg/Android/Sdk/build-tools/36.0.0/apksigner sign \
+  --key $AOSP/build/make/target/product/security/platform.pk8 \
+  --cert $AOSP/build/make/target/product/security/platform.x509.pem \
+  --out $APK_SIGNED \
+  $APK_ALIGNED
+
+adb install -r -g $APK_SIGNED

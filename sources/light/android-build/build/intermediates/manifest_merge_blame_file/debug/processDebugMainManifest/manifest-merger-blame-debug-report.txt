@@ -1,0 +1,210 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.nesg.aaos.light"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="28"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+11-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:7:5-79
+11-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:7:22-76
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:8:5-79
+12-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:8:22-76
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:9:5-67
+13-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:9:22-64
+14    <uses-permission android:name="android.permission.INTERNAL_SYSTEM_WINDOW" />
+14-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:10:5-81
+14-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:10:22-78
+15
+16    <!-- Bắt buộc cho TYPE_APPLICATION_OVERLAY -->
+17    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+17-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:13:5-78
+17-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:13:22-75
+18
+19    <supports-screens
+19-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:15:5-19:39
+20        android:anyDensity="true"
+20-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:16:9-34
+21        android:largeScreens="true"
+21-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:17:9-36
+22        android:normalScreens="true"
+22-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:18:9-37
+23        android:smallScreens="true" />
+23-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:19:9-36
+24
+25    <permission
+25-->[androidx.core:core:1.17.0] /home/nesg/.gradle/caches/9.3.1/transforms/b51518a94f09ee8117d69f5260ad0efa/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+26        android:name="com.nesg.aaos.light.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+26-->[androidx.core:core:1.17.0] /home/nesg/.gradle/caches/9.3.1/transforms/b51518a94f09ee8117d69f5260ad0efa/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+27        android:protectionLevel="signature" />
+27-->[androidx.core:core:1.17.0] /home/nesg/.gradle/caches/9.3.1/transforms/b51518a94f09ee8117d69f5260ad0efa/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+28
+29    <uses-permission android:name="com.nesg.aaos.light.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+29-->[androidx.core:core:1.17.0] /home/nesg/.gradle/caches/9.3.1/transforms/b51518a94f09ee8117d69f5260ad0efa/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+29-->[androidx.core:core:1.17.0] /home/nesg/.gradle/caches/9.3.1/transforms/b51518a94f09ee8117d69f5260ad0efa/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+30
+31    <application
+31-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:21:5-78:19
+32        android:name="org.qtproject.qt.android.bindings.QtApplication"
+32-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:22:9-71
+33        android:allowBackup="false"
+33-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:26:9-36
+34        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+34-->[androidx.core:core:1.17.0] /home/nesg/.gradle/caches/9.3.1/transforms/b51518a94f09ee8117d69f5260ad0efa/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+35        android:debuggable="true"
+36        android:enableOnBackInvokedCallback="false"
+36-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:25:9-52
+37        android:extractNativeLibs="true"
+38        android:fullBackupOnly="false"
+38-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:27:9-39
+39        android:hardwareAccelerated="true"
+39-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:23:9-43
+40        android:label="NESG Light"
+40-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:24:9-35
+41        android:usesCleartextTraffic="true" >
+41-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:28:9-44
+42
+43        <!-- Chỉ dùng để start service rồi thoát. Không hiển thị Qt UI. -->
+44        <activity
+44-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:31:9-46:20
+45            android:name="com.nesg.aaos.light.LightOverlayLauncherActivity"
+45-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:32:13-76
+46            android:excludeFromRecents="true"
+46-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:35:13-46
+47            android:exported="true"
+47-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:38:13-36
+48            android:label="NESG Light"
+48-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:33:13-39
+49            android:launchMode="singleTask"
+49-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:34:13-44
+50            android:screenOrientation="landscape"
+50-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:36:13-50
+51            android:theme="@style/NesgLightLauncherTheme" >
+51-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:37:13-58
+52            <intent-filter>
+52-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:40:13-44:29
+53                <action android:name="android.intent.action.MAIN" />
+53-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:41:17-69
+53-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:41:25-66
+54
+55                <category android:name="android.intent.category.DEFAULT" />
+55-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:42:17-76
+55-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:42:27-73
+56                <category android:name="android.intent.category.LAUNCHER" />
+56-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:43:17-77
+56-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:43:27-74
+57            </intent-filter>
+58        </activity>
+59
+60        <!-- Overlay thật -->
+61        <service
+61-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:49:9-57:19
+62            android:name="com.nesg.aaos.light.LightOverlayService"
+62-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:50:13-67
+63            android:enabled="true"
+63-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:51:13-35
+64            android:exported="false"
+64-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:52:13-37
+65            android:stopWithTask="false" >
+65-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:53:13-41
+66            <meta-data
+66-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:54:13-56:40
+67                android:name="android.app.background_running"
+67-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:55:17-62
+68                android:value="true" />
+68-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:56:17-37
+69        </service>
+70
+71        <receiver
+71-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:59:9-66:20
+72            android:name="com.nesg.aaos.light.OverlayActivationReceiver"
+72-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:60:13-54
+73            android:enabled="true"
+73-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:61:13-35
+74            android:exported="true" >
+74-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:62:13-36
+75            <intent-filter>
+75-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:63:13-65:29
+76                <action android:name="com.nesg.aaos.overlay.action.ACTIVATE" />
+76-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:64:17-80
+76-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:64:25-77
+77            </intent-filter>
+78        </receiver>
+79
+80        <provider
+81            android:name="androidx.core.content.FileProvider"
+81-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:69:13-62
+82            android:authorities="com.nesg.aaos.light.qtprovider"
+82-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:70:13-62
+83            android:exported="false"
+83-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:71:13-37
+84            android:grantUriPermissions="true" >
+84-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:72:13-47
+85            <meta-data
+85-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:73:13-75:60
+86                android:name="android.support.FILE_PROVIDER_PATHS"
+86-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:74:17-67
+87                android:resource="@xml/qtprovider_paths" />
+87-->/home/nesg/aaos-apps/light/android-build/AndroidManifest.xml:75:17-57
+88        </provider>
+89        <provider
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+90            android:name="androidx.startup.InitializationProvider"
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:25:13-67
+91            android:authorities="com.nesg.aaos.light.androidx-startup"
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:26:13-68
+92            android:exported="false" >
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:27:13-37
+93            <meta-data
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+94                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+95                android:value="androidx.startup" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+96        </provider>
+97
+98        <receiver
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+99            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+100            android:directBootAware="false"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+101            android:enabled="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+102            android:exported="true"
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+103            android:permission="android.permission.DUMP" >
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+105                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+106            </intent-filter>
+107            <intent-filter>
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+108                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+109            </intent-filter>
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+111                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+114                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/nesg/.gradle/caches/9.3.1/transforms/6ab7f5f5006f8c4219f933de6cc03e9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+115            </intent-filter>
+116        </receiver>
+117    </application>
+118
+119</manifest>

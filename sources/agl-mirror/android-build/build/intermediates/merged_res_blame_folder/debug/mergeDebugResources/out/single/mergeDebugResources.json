@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.nesg.aaos.mirror-debug-12:/xml_qtprovider_paths.xml.flat",
+        "source": "com.nesg.aaos.mirror-android-build-13:/xml/qtprovider_paths.xml"
+    }
+]

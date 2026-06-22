@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_launcher_standalone_FILE /home/nesg/aaos-apps/launcher/liblauncher_standalone_arm64-v8a.so)
+set(__QT_DEPLOY_TARGET_launcher_standalone_TYPE MODULE_LIBRARY)

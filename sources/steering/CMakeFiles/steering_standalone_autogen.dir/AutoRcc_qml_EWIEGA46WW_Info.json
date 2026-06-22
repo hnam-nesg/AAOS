@@ -1,0 +1,29 @@
+{
+	"BUILD_DIR" : "/home/nesg/aaos-apps/steering/steering_standalone_autogen",
+	"CMAKE_BINARY_DIR" : "/home/nesg/aaos-apps/steering",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/nesg/aaos-apps/steering",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/nesg/aaos-apps/steering",
+	"CMAKE_SOURCE_DIR" : "/home/nesg/aaos-apps/steering",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/nesg/aaos-apps/steering/steering_standalone_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/nesg/aaos-apps/steering/HL_Button.qml",
+		"/home/nesg/aaos-apps/steering/Steering.qml",
+		"/home/nesg/aaos-apps/steering/ButtonControl.qml",
+		"/home/nesg/aaos-apps/steering/BorderColor.qml",
+		"/home/nesg/aaos-apps/steering/Background.qml"
+	],
+	"LOCK_FILE" : "/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_autogen.dir/AutoRcc_qml_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "qml" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_qml.cpp",
+	"RCC_EXECUTABLE" : "/home/nesg/Qt/6.11.1/gcc_64/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/nesg/aaos-apps/steering/CMakeFiles/steering_standalone_autogen.dir/AutoRcc_qml_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/nesg/aaos-apps/steering/qml.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
